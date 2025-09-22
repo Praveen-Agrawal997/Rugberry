@@ -23,27 +23,6 @@
             <h2 class="product-heading text-center">Products</h2>
         </div>
 
-        <!-- <div class="row align-items-center border p-3 bg-white">
-                    <div class="col-12 col-sm-4 d-flex justify-content-center justify-content-sm-start">
-                        <div class="view-options">
-                            <i class="bi bi-grid-fill active"></i>
-                            <i class="bi bi-grid-3x3-gap"></i>
-                            <i class="bi bi-list"></i>
-                        </div>
-                    </div>
-                    <div class="col-12 col-sm-4 no-of-items text-center mt-2 mt-sm-0">152 products</div>
-                    <div class="col-6 col-sm-3 d-flex justify-content-center justify-content-sm-end mt-2 mt-sm-0">
-                        <div class="sort-filter d-flex">
-                            <button>Sort by &nbsp;&nbsp;<span><i class="fa-solid fa-caret-down"></i></span></button>
-                        </div>
-                    </div>
-                    <div class="col-6 col-sm-1 d-flex justify-content-center justify-content-sm-end mt-2 mt-sm-0">
-                        <div class="sort-filter d-flex">
-                            <button>Filter</button>
-                        </div>
-                    </div>
-                </div> -->
-
         <div class="row py-5 px-2 text-center">
             <!-- First Card -->
             <div class="col-6 col-md-4 py-3">
